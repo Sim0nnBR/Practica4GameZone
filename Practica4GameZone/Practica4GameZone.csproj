@@ -1,0 +1,38 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Imagenes\fc27.jpg" />
+    <None Remove="Imagenes\FNAFSB.jpg" />
+    <None Remove="Imagenes\godofwar.jpg" />
+    <None Remove="Imagenes\GTAVI.jpg" />
+    <None Remove="Imagenes\minecraft.jpg" />
+    <None Remove="Imagenes\reddead.jpg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="MySql.Data" Version="26.10.0" />
+    <PackageReference Include="System.Speech" Version="11.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Catalogo.Componentes\Catalogo.Componentes.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Imagenes\fc27.jpg" />
+    <Resource Include="Imagenes\FNAFSB.jpg" />
+    <Resource Include="Imagenes\godofwar.jpg" />
+    <Resource Include="Imagenes\GTAVI.jpg" />
+    <Resource Include="Imagenes\minecraft.jpg" />
+    <Resource Include="Imagenes\reddead.jpg" />
+  </ItemGroup>
+
+</Project>
